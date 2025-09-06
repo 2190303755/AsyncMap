@@ -1,0 +1,8 @@
+{
+  "item.async_map.async_map": "可疑的地图",
+  "item.async_map.async_map.status": "地图状态：%s",
+  "item.async_map.async_map.available": "我将，巡征追猎",
+  "item.async_map.async_map.pending": "不息的演算",
+  "item.async_map.async_map.failure": "前面的区域，以后再来探索吧！",
+  "item.async_map.async_map.success": "魔术技巧！"
+}

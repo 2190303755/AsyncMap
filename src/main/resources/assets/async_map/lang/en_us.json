@@ -1,0 +1,8 @@
+{
+  "item.async_map.async_map": "Suspicious Map",
+  "item.async_map.async_map.status": "Map Status: %s",
+  "item.async_map.async_map.available": "Available",
+  "item.async_map.async_map.pending": "Pending",
+  "item.async_map.async_map.failure": "How about we explore the area later?",
+  "item.async_map.async_map.success": "Watch this magic trick!"
+}

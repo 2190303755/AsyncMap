@@ -1,0 +1,11 @@
+{
+  "parent": "item/map",
+  "overrides": [
+    {
+      "predicate": {
+        "available": 1
+      },
+      "model": "item/filled_map"
+    }
+  ]
+}
